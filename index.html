@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leon Spinto | Cybersecurity, Networking & Web Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Leon Spinto - Computer Science Graduate, Cybersecurity & Networking Enthusiast, and Freelance Web Developer.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">Leon<span>.</span></a>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="ph ph-sun light-icon"></i>
+                    <i class="ph ph-moon dark-icon"></i>
+                </button>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <p class="greeting">Hello, world! I am</p>
+                    <h1 class="name">Leon Spinto.</h1>
+                    <h2 class="title">Cybersecurity & Networking Enthusiast | Web Developer</h2>
+                    <p class="short-bio">
+                        Computer Science graduate building secure, responsive, and user-friendly web applications while
+                        continuously exploring cybersecurity and network systems.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            View Projects <i class="ph ph-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image reveal-right">
+                    <div class="image-wrapper hero-card-wrapper glass">
+                        <div class="hero-avatar">
+                            <div class="avatar-icon-ring">
+                                <i class="ph ph-shield-check"></i>
+                            </div>
+                            <h3 class="avatar-name">Leon Spinto</h3>
+                            <p class="avatar-tag">CS Graduate & Developer</p>
+                            <div class="hero-badge-group">
+                                <span class="badge-pill"><i class="ph ph-lock"></i> Cybersecurity</span>
+                                <span class="badge-pill"><i class="ph ph-globe-hemisphere-west"></i> Networking</span>
+                                <span class="badge-pill"><i class="ph ph-code-simple"></i> Web Dev</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section glass-section">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p>
+                            I’m a Computer Science graduate and a Cybersecurity & Networking enthusiast with hands-on
+                            experience working on real-world projects. I enjoy building secure, responsive, and
+                            user-friendly web applications as a freelancer. I’m passionate about exploring new
+                            technologies, solving technical problems, and continuously improving my skills in
+                            cybersecurity, networking, and software development.
+                        </p>
+                    </div>
+                    <div class="about-highlights reveal-right">
+                        <div class="highlight-card glass">
+                            <div class="highlight-icon">
+                                <i class="ph ph-shield-check"></i>
+                            </div>
+                            <div class="highlight-info">
+                                <h3>Cybersecurity & VAPT</h3>
+                                <p>Ethical hacking trainee with focus on web security & vulnerability assessments.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card glass">
+                            <div class="highlight-icon">
+                                <i class="ph ph-browsers"></i>
+                            </div>
+                            <div class="highlight-info">
+                                <h3>Freelance Web Dev</h3>
+                                <p>Designing and deploying full-stack client solutions & custom web platforms.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card glass">
+                            <div class="highlight-icon">
+                                <i class="ph ph-tree-structure"></i>
+                            </div>
+                            <div class="highlight-info">
+                                <h3>Networking & Protocols</h3>
+                                <p>Deep understanding of TCP/IP, DNS, HTTP/HTTPS, and network analysis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal">Skills</h2>
+                <div class="skills-grid">
+
+                    <!-- Software Development -->
+                    <div class="skill-category reveal">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="ph ph-code"></i></div>
+                            <h3 class="category-title">Software Development</h3>
+                        </div>
+                        <p class="skill-desc">Application development, problem-solving, debugging</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">App Development</span>
+                            <span class="skill-tag">Problem Solving</span>
+                            <span class="skill-tag">Debugging</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Development -->
+                    <div class="skill-category reveal" style="transition-delay: 0.1s">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="ph ph-layout"></i></div>
+                            <h3 class="category-title">Frontend Development</h3>
+                        </div>
+                        <p class="skill-desc">HTML, CSS, JavaScript, responsive web design</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Responsive Web Design</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend Development -->
+                    <div class="skill-category reveal" style="transition-delay: 0.2s">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="ph ph-database"></i></div>
+                            <h3 class="category-title">Backend Development</h3>
+                        </div>
+                        <p class="skill-desc">APIs, databases, server-side development</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">APIs</span>
+                            <span class="skill-tag">Databases</span>
+                            <span class="skill-tag">Server-side Development</span>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity -->
+                    <div class="skill-category reveal" style="transition-delay: 0.3s">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="ph ph-shield-warning"></i></div>
+                            <h3 class="category-title">Cybersecurity</h3>
+                        </div>
+                        <p class="skill-desc">VAPT, web security, vulnerability assessment, security testing</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">VAPT</span>
+                            <span class="skill-tag">Web Security</span>
+                            <span class="skill-tag">Vulnerability Assessment</span>
+                            <span class="skill-tag">Security Testing</span>
+                        </div>
+                    </div>
+
+                    <!-- Networking -->
+                    <div class="skill-category reveal" style="transition-delay: 0.4s">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="ph ph-network"></i></div>
+                            <h3 class="category-title">Networking</h3>
+                        </div>
+                        <p class="skill-desc">TCP/IP, DNS, HTTP/HTTPS, network troubleshooting, basic network security
+                        </p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">TCP/IP</span>
+                            <span class="skill-tag">DNS</span>
+                            <span class="skill-tag">HTTP/HTTPS</span>
+                            <span class="skill-tag">Network Troubleshooting</span>
+                            <span class="skill-tag">Basic Network Security</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section glass-section">
+            <div class="container">
+                <h2 class="section-title reveal">Selected Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- Project 1: Facial Skincare Recommendation System -->
+                    <div class="project-card glass reveal">
+                        <div class="project-banner bg-gradient-1">
+                            <div class="banner-icon"><i class="ph ph-sparkles"></i></div>
+                            <span class="project-type-badge">ML Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Facial Skincare Recommendation System – ML</h3>
+                            <p class="project-desc">Machine learning-based system that analyzes facial skin conditions
+                                and recommends suitable skincare products or routines.</p>
+                            <div class="project-tech">
+                                <span>Machine Learning</span>
+                                <span>Python</span>
+                                <span>Image Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: NSS Audiobook -->
+                    <div class="project-card glass reveal" style="transition-delay: 0.05s">
+                        <div class="project-banner bg-gradient-2">
+                            <div class="banner-icon"><i class="ph ph-headphones"></i></div>
+                            <span class="project-type-badge">Web Platform</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">NSS Audiobook</h3>
+                            <p class="project-desc">An audiobook platform developed for an NSS unit to provide
+                                accessible audio-based educational and awareness content.</p>
+                            <div class="project-tech">
+                                <span>Audio Platform</span>
+                                <span>Web Development</span>
+                                <span>Accessibility</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Free Toolkit Website -->
+                    <div class="project-card glass reveal" style="transition-delay: 0.1s">
+                        <div class="project-banner bg-gradient-3">
+                            <div class="banner-icon"><i class="ph ph-wrench"></i></div>
+                            <span class="project-type-badge">Live Tool</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header-row">
+                                <h3 class="project-title">Free Toolkit Website</h3>
+                                <a href="https://leonspinto.github.io/freetoolkit-website/" target="_blank"
+                                    rel="noopener noreferrer" class="live-link-btn" title="Open Toolkit Site">
+                                    <i class="ph ph-arrow-square-out"></i>
+                                </a>
+                            </div>
+                            <p class="project-desc">This tool is free for users to get basic web utility tools and
+                                applications online.</p>
+                            <div class="project-tech">
+                                <span>Web Utilities</span>
+                                <span>JavaScript</span>
+                                <span>Open Source</span>
+                            </div>
+                            <div class="project-action-link">
+                                <a href="https://leonspinto.github.io/freetoolkit-website/" target="_blank"
+                                    rel="noopener noreferrer" class="link-with-icon">
+                                    Visit Free Toolkit Website <i class="ph ph-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Automated Attendance System -->
+                    <div class="project-card glass reveal" style="transition-delay: 0.15s">
+                        <div class="project-banner bg-gradient-4">
+                            <div class="banner-icon"><i class="ph ph-user-check"></i></div>
+                            <span class="project-type-badge">Management System</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Automated Attendance System</h3>
+                            <p class="project-desc">Automated attendance management system designed to record, track,
+                                and manage attendance efficiently.</p>
+                            <div class="project-tech">
+                                <span>Web Application</span>
+                                <span>Automation</span>
+                                <span>Database</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: ZATCA Verification System -->
+                    <div class="project-card glass reveal" style="transition-delay: 0.2s">
+                        <div class="project-banner bg-gradient-5">
+                            <div class="banner-icon"><i class="ph ph-shield-check"></i></div>
+                            <span class="project-type-badge">Client Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">ZATCA Verification System – Client Project</h3>
+                            <p class="project-desc">A web-based solution developed for a client to verify and manage
+                                ZATCA-related documents and information.</p>
+                            <div class="project-tech">
+                                <span>Client Solution</span>
+                                <span>Document Verification</span>
+                                <span>Web Security</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Parish Connect -->
+                    <div class="project-card glass reveal" style="transition-delay: 0.25s">
+                        <div class="project-banner bg-gradient-6">
+                            <div class="banner-icon"><i class="ph ph-users-three"></i></div>
+                            <span class="project-type-badge">Client Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Parish Connect</h3>
+                            <p class="project-desc">A digital platform designed to connect parish members and simplify
+                                communication, announcements, events, and community activities.</p>
+                            <div class="project-tech">
+                                <span>Community Platform</span>
+                                <span>Client Project</span>
+                                <span>Web Development</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: Car Rental Website -->
+                    <div class="project-card glass reveal" style="transition-delay: 0.3s">
+                        <div class="project-banner bg-gradient-7">
+                            <div class="banner-icon"><i class="ph ph-car"></i></div>
+                            <span class="project-type-badge">Mini Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Car Rental Website – Mini Project</h3>
+                            <p class="project-desc">A responsive car rental website that allows users to explore
+                                available vehicles and manage rental-related information.</p>
+                            <div class="project-tech">
+                                <span>Responsive Web</span>
+                                <span>Frontend</span>
+                                <span>Mini Project</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <h2 class="section-title reveal">Experience</h2>
+
+                <div class="timeline">
+                    <!-- Freelance Web Developer -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Freelance Web Developer</h3>
+                                <span class="timeline-date">Freelance</span>
+                            </div>
+                            <h4 class="timeline-subtitle">Independent Web Development</h4>
+                            <ul class="timeline-list">
+                                <li>Developed websites and web applications for clients.</li>
+                                <li>Handled frontend, backend, deployment, and maintenance.</li>
+                                <li>Worked on client projects such as ZATCA verification and Parish Connect.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity Intern TEXIAL -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Cybersecurity Intern</h3>
+                                <span class="timeline-date">April 2026 – Present</span>
+                            </div>
+                            <h4 class="timeline-subtitle">TEXIAL Bangalore(CEH Trainee)</h4>
+                            <p class="timeline-desc">Receiving specialized hands-on training in Certified Ethical
+                                Hacking (CEH), performing web security assessments, and exploring vulnerability testing
+                                methodologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity Intern Techbyheart -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Cybersecurity Intern</h3>
+                                <span class="timeline-date">April 7, 2025 – May 7, 2025</span>
+                            </div>
+                            <h4 class="timeline-subtitle">Techbyheart Kochi</h4>
+                            <p class="timeline-desc">Engaged in intensive cybersecurity training, focusing on network
+                                analysis, vulnerability assessment, and threat identification.</p>
+                        </div>
+                    </div>
+
+                    <!-- NxtWave Workshop -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Generative AI Workshop Project</h3>
+                                <span class="timeline-date">Dec 2023</span>
+                            </div>
+                            <h4 class="timeline-subtitle">NxtWave</h4>
+                            <ul class="timeline-list">
+                                <li>Built and trained a generative AI model as part of NxtWave AI workshop.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section glass-section">
+            <div class="container contact-container reveal">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="contact-desc">
+                        I’m open to freelance web development work, cybersecurity collaborations, and full-time
+                        technical opportunities. Feel free to connect with me!
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:leonspinto04@gmail.com" class="contact-link">
+                            <i class="ph ph-envelope-simple"></i> leonspinto04@gmail.com
+                        </a>
+                        <a href="https://github.com/leonspinto" target="_blank" rel="noopener noreferrer"
+                            class="contact-link">
+                            <i class="ph ph-github-logo"></i> github.com/leonspinto
+                        </a>
+                        <a href="https://www.linkedin.com/in/leon-spinto-5b97372b7?original_referer=" target="_blank"
+                            rel="noopener noreferrer" class="contact-link">
+                            <i class="ph ph-linkedin-logo"></i> linkedin.com/in/leon-spinto
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper glass">
+                    <form id="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out!');">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required placeholder="Mail ID">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required
+                                placeholder="Hello Leon, I would like to talk about a project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Send Message <i class="ph ph-paper-plane-tilt"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">Leon<span>.</span></a>
+                <p>Building secure, user-friendly, and responsive digital experiences.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/leonspinto" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+                        class="ph ph-github-logo"></i></a>
+                <a href="https://www.linkedin.com/in/leon-spinto-5b97372b7?original_referer=" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="mailto:leonspinto04@gmail.com" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Leon Spinto. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
